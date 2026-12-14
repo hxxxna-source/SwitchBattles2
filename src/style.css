@@ -151,3 +151,5 @@
 .team-id-label{display:block;color:var(--muted,#9aa);font-size:.72rem;letter-spacing:.06em;overflow-wrap:anywhere;margin:4px 0 12px}
 
 .evidence-link{display:inline-flex;align-items:center;gap:5px;width:max-content;color:#78c8ff;font-size:.78rem;font-weight:800;letter-spacing:.045em;text-decoration:none;margin:6px 0}.evidence-link:hover{text-decoration:underline;color:#b5e4ff}
+
+.ladder-create-panel{margin:18px 0 22px;padding:18px;border:1px solid #344b69;border-radius:8px;background:#0a1320}.ladder-create-panel h4{margin:0 0 6px;color:#f3f7ff}.ladder-create-panel p{margin:0 0 12px;color:#aabbd0;font-size:13px;line-height:1.5}.ladder-create-panel .ladder-team-name{margin-bottom:10px}.ladder-create-panel .ladder-action{width:100%;min-height:44px}
