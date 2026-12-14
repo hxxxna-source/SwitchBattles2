@@ -39,3 +39,6 @@
 .chat-line>span:last-child{display:flex;flex-direction:column;gap:4px}
 .chat-line b{font-size:9px;color:#ff8793;letter-spacing:.7px}
 @media(max-width:720px){.avatar-upload{padding:10px}.global-chat-message{min-width:210px}}
+
+/* Exclusive SwitchBattles2 creator crown on the owner's avatar */
+.creator-avatar{position:relative;overflow:visible!important}.creator-avatar-badge{position:absolute;right:-5px;bottom:-4px;width:19px;height:19px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(145deg,#ffe18a,#d99a22);border:2px solid #111722;color:#241707;box-shadow:0 2px 8px #0009;z-index:2}.avatar.big .creator-avatar-badge{width:25px;height:25px;right:-5px;bottom:-3px}.chat-avatar.creator-avatar{overflow:visible}.chat-avatar.creator-avatar img{border-radius:50%;overflow:hidden}
