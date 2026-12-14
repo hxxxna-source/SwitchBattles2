@@ -269,3 +269,11 @@
 .ladder-standing-card[role='button']:focus-visible{outline:2px solid #54a5ff;outline-offset:3px}
 .team-manage-cta{min-height:42px!important;padding:10px 13px!important;border-color:#54a5ff!important;color:#d9edff!important;background:linear-gradient(110deg,#173958,#14263b)!important;font-weight:950!important;letter-spacing:.7px!important;white-space:nowrap}
 @media(max-width:650px){.ladder-standing-card[role='button']{display:grid;grid-template-columns:minmax(0,1fr) repeat(3,42px);gap:8px;padding:14px 10px}.ladder-standing-card[role='button'] .standing-actions{grid-column:1/-1;display:block;padding:0;margin-top:5px}.ladder-standing-card[role='button'] .team-manage-cta{display:block;width:100%;min-height:48px!important;font-size:10px!important}.ladder-standing-card[role='button'] .standing-team-open{min-height:46px}}
+
+
+/* Team profile navigation: dedicated edit tab beside ladder return */
+.team-profile-nav{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:12px}
+.team-profile-nav>button{min-height:44px;flex:1 1 150px;padding:10px 14px;border-radius:7px;font-size:10px;font-weight:950;letter-spacing:.8px}
+.team-profile-nav .team-edit-tab{border:1px solid #e3485b;background:linear-gradient(110deg,#e83c50,#a9233b);color:#fff;box-shadow:0 7px 20px #d72f4526}
+.team-profile-nav .team-edit-tab.active{background:linear-gradient(110deg,#263d59,#17263a);border-color:#58aaff;color:#d9edff;box-shadow:none}
+@media(max-width:520px){.team-profile-nav{display:grid;grid-template-columns:1fr 1fr;gap:8px}.team-profile-nav>button{min-width:0;min-height:48px;padding:9px 7px;font-size:9px;line-height:1.2}}
