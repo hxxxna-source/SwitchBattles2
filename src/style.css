@@ -149,3 +149,5 @@
 .ladder-team-standing{width:100%;text-align:left;cursor:pointer;background:rgba(255,255,255,.025);color:inherit;border:1px solid rgba(255,255,255,.08);font:inherit;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;border-radius:10px;margin:7px 0;transition:border-color .18s,background .18s}.ladder-team-standing:hover{border-color:var(--accent,#e33);background:rgba(255,255,255,.055)}.ladder-team-standing span{font-size:.82rem;color:var(--muted,#aaa);text-align:right}@media(max-width:600px){.ladder-team-standing{align-items:flex-start;flex-direction:column}.ladder-team-standing span{text-align:left}}
 
 .team-id-label{display:block;color:var(--muted,#9aa);font-size:.72rem;letter-spacing:.06em;overflow-wrap:anywhere;margin:4px 0 12px}
+
+.evidence-link{display:inline-flex;align-items:center;gap:5px;width:max-content;color:#78c8ff;font-size:.78rem;font-weight:800;letter-spacing:.045em;text-decoration:none;margin:6px 0}.evidence-link:hover{text-decoration:underline;color:#b5e4ff}
