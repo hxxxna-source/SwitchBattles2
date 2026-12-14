@@ -263,3 +263,9 @@
  .team-profile-overlay{inset:8px 8px max(8px,env(safe-area-inset-bottom))!important;max-height:calc(100dvh - 16px)!important;padding:14px!important;border-radius:13px!important}
  .team-profile-overlay .team-management-actions{grid-template-columns:1fr}
 }
+
+/* Mobile-first team management entry point */
+.ladder-standing-card[role='button']{cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:rgba(84,165,255,.18)}
+.ladder-standing-card[role='button']:focus-visible{outline:2px solid #54a5ff;outline-offset:3px}
+.team-manage-cta{min-height:42px!important;padding:10px 13px!important;border-color:#54a5ff!important;color:#d9edff!important;background:linear-gradient(110deg,#173958,#14263b)!important;font-weight:950!important;letter-spacing:.7px!important;white-space:nowrap}
+@media(max-width:650px){.ladder-standing-card[role='button']{display:grid;grid-template-columns:minmax(0,1fr) repeat(3,42px);gap:8px;padding:14px 10px}.ladder-standing-card[role='button'] .standing-actions{grid-column:1/-1;display:block;padding:0;margin-top:5px}.ladder-standing-card[role='button'] .team-manage-cta{display:block;width:100%;min-height:48px!important;font-size:10px!important}.ladder-standing-card[role='button'] .standing-team-open{min-height:46px}}
