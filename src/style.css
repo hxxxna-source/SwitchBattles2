@@ -174,3 +174,39 @@
 .ladder-empty-state{display:flex;flex-direction:column;align-items:center;gap:8px;padding:36px 18px;text-align:center;color:#9db0c9}.ladder-empty-state svg{color:#e7b85d}.ladder-empty-state b{color:#fff;font:900 20px 'Barlow Condensed';text-transform:uppercase}.ladder-empty-state p{max-width:340px;margin:0;font-size:11px;line-height:1.6}
 .standing-player-tag{color:#91a6c1;font-size:8px;font-weight:900;letter-spacing:1px}
 @media(max-width:650px){.ladder-standings-summary{grid-template-columns:1fr 1fr}.ladder-standings-summary>div:first-child{grid-column:1/-1}.ladder-standings-headrow{display:none}.ladder-standing-card{grid-template-columns:minmax(0,1fr) repeat(3,35px);gap:7px;padding:12px 10px}.ladder-standing-card .standing-actions{grid-column:1/-1;justify-content:flex-start;padding-left:42px}.ladder-standing-card .standing-actions button{flex:1}.player-standing-card{grid-template-columns:minmax(0,1fr) repeat(3,35px)}}
+
+
+/* Competitive ladder visual refresh */
+.division-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin:26px 0 14px}
+.division-heading label{color:#ff5366;font-size:9px;font-weight:950;letter-spacing:2px}
+.division-heading h3{margin:5px 0;color:#fff;font:950 clamp(24px,4vw,34px) 'Barlow Condensed';letter-spacing:.4px;text-transform:uppercase}
+.division-heading p{margin:0;color:#9aabc1;font-size:11px}
+.division-live-tag{white-space:nowrap;color:#78e6b5;background:#10271f;border:1px solid #246849;border-radius:30px;padding:7px 11px;font-size:8px;font-weight:900;letter-spacing:1px}
+.ladder-standings{border:1px solid #354b68;border-radius:15px;box-shadow:0 16px 42px rgba(0,0,0,.24)}
+.ladder-standings-summary{background:#344963}
+.ladder-standings-summary>div{background:linear-gradient(145deg,#172940,#101a2a);padding:18px}
+.ladder-standings-summary b{font-size:24px}
+.ladder-standings-headrow{background:#0a111d;padding:13px 18px}
+.ladder-standing-card{min-height:82px;grid-template-columns:minmax(140px,1.8fr) .48fr .48fr .72fr minmax(120px,1.4fr);padding:16px 18px;background:linear-gradient(100deg,#15263c,#101a29);transition:background .18s,border-color .18s}
+.ladder-standing-card:hover{background:linear-gradient(100deg,#1c3450,#14243a)}
+.ladder-standing-card.top-ranked-team{background:linear-gradient(100deg,rgba(126,91,31,.25),#142238 48%,#101a29);box-shadow:inset 3px 0 #e8bb61}
+.top-ranked-team .standing-rank{background:linear-gradient(145deg,#f5d27e,#a9772d);color:#1a1720;font-size:20px}
+.standing-team-identity b{font-size:15px;letter-spacing:.2px}
+.standing-team-identity small{font-size:8px}
+.standing-stat{display:flex;flex-direction:column;align-items:center;gap:4px}
+.standing-stat strong{font:950 21px 'Barlow Condensed';font-variant-numeric:tabular-nums}
+.standing-stat small{color:#8499b5;font-size:7px;font-weight:950;letter-spacing:1px}
+.standing-stat.standing-winrate strong{color:#6ee7b7}
+.standing-actions button{border-radius:6px;font-size:8px;letter-spacing:.3px}
+.team-name-editor{padding:16px;border:1px solid #3b5676;border-radius:10px;background:linear-gradient(135deg,#15283e,#0c1522);margin:12px 0}
+.team-name-editor input{width:100%;box-sizing:border-box}
+@media(max-width:650px){
+ .division-heading{align-items:flex-start;flex-direction:column}
+ .division-live-tag{align-self:flex-start}
+ .ladder-standing-card{grid-template-columns:minmax(0,1fr) repeat(3,42px);gap:8px;padding:14px 10px}
+ .standing-stat{align-self:center}
+ .standing-stat strong{font-size:18px}
+ .standing-stat small{font-size:6px}
+ .ladder-standing-card .standing-actions{grid-column:1/-1;padding-left:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+ .ladder-standing-card .standing-actions button{width:100%;min-width:0;padding:7px 3px;font-size:7px}
+}
