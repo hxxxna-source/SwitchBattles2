@@ -62,3 +62,53 @@
 .ladder-invite span{display:flex;flex:1;flex-direction:column;gap:4px}
 .ladder-invite small{font-size:8px;color:#96a4b8}
 @media(max-width:720px){.ladder-invite{flex-wrap:wrap}.ladder-invite span{flex-basis:100%}}
+
+
+/* Premium esports division cards */
+.ladder-page{position:relative;max-width:1440px;margin:0 auto;padding:54px 7% 68px}
+.ladder-page>label{display:inline-flex;align-items:center;gap:9px;color:#9fb5d2}
+.ladder-page>label:before{content:"";width:22px;height:2px;background:var(--red);box-shadow:0 0 12px #f04455}
+.ladder-page h2{font-size:clamp(48px,6vw,70px);letter-spacing:.5px;margin:10px 0 8px;text-shadow:0 8px 30px #000}
+.ladder-page>.section-intro{max-width:700px;font-size:13px;margin-bottom:28px}
+.ladder-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:26px 0 30px}
+.ladder-card-active{position:relative;isolation:isolate;overflow:hidden;min-height:0;padding:23px 23px 21px;gap:12px;border:1px solid #35445c;border-radius:12px;background:linear-gradient(145deg,#172438 0%,#101722 54%,#0c111a 100%);box-shadow:0 14px 36px #0005;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.ladder-card-active:before{content:"";position:absolute;z-index:-1;right:-58px;top:-75px;width:210px;height:210px;border:1px solid #54a5ff25;border-radius:50%;box-shadow:0 0 0 22px #54a5ff08,0 0 0 48px #54a5ff05}
+.ladder-card-active:after{content:"";position:absolute;z-index:-1;left:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--red),#54a5ff);opacity:.9}
+.ladder-card-active:hover{transform:translateY(-3px);border-color:#607b9e;box-shadow:0 18px 42px #0008,0 0 22px #54a5ff12}
+.ladder-card-active>.ladder-number{top:18px;right:19px;color:#7387a3;font-size:30px;opacity:.65}
+.ladder-card-active>small{color:#8fa8c7;font-size:9px;letter-spacing:1.8px}
+.ladder-card-active>b{font:900 38px/.95 'Barlow Condensed',sans-serif;letter-spacing:.5px}
+.ladder-card-active>p{font-size:11px;color:#aebbd0;min-height:14px}
+.ladder-card-active .ladder-status{display:flex;align-items:center;gap:8px;margin:2px 0 1px;padding:9px 11px;border:1px solid #31435b;border-radius:6px;background:#0a111c;color:#b7c9df;font-size:9px;letter-spacing:1.1px}
+.ladder-card-active .ladder-status:before{content:"";width:6px;height:6px;flex:0 0 6px;border-radius:50%;background:#52d69a;box-shadow:0 0 9px #52d69a88}
+.ladder-card-active .ladder-action{min-height:43px;border-radius:5px;background:linear-gradient(100deg,#e83c50,#b9253d);box-shadow:0 7px 18px #d72f4526;font-size:10px;letter-spacing:1.4px}
+.ladder-card-active .ladder-action:hover{filter:brightness(1.12);box-shadow:0 8px 24px #e83c5040}
+.ladder-card-active .ladder-action:disabled{opacity:.55;box-shadow:none}
+.ladder-team-name{min-height:42px;border-radius:5px;background:#0b121d;border-color:#34445d}
+.ladder-team-directory{margin-top:5px;padding:13px;border:1px solid #2e3d53;border-radius:7px;background:#0b121c}
+.ladder-directory-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px;color:#e4ecf7}
+.ladder-directory-heading b{font-size:9px;letter-spacing:1.2px}
+.ladder-directory-heading span{font-size:8px;color:#8fa3bd;letter-spacing:1px}
+.ladder-team-list{max-height:210px;gap:6px}
+.ladder-team-option{display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 10px;border:1px solid #29384d;border-radius:5px;background:linear-gradient(100deg,#141f2e,#101824);color:#e4ebf5;transition:border-color .15s,background .15s}
+.ladder-team-option:hover,.ladder-team-option.selected{border-color:#54a5ff;background:#17283d}
+.team-rank{display:grid;place-items:center;width:27px;height:27px;flex:0 0 27px;border-radius:4px;background:#202e42;color:#83baff;font:800 15px 'Barlow Condensed'}
+.team-option-name{display:flex;flex:1;flex-direction:column;gap:3px;font-weight:800;font-size:11px}
+.team-option-name small{font-size:7px;color:#8498b4;letter-spacing:1px}
+.ladder-team-option>svg{color:#8ca2bd}
+.ladder-empty{margin:0;padding:14px 7px;color:#8fa0b8;font-size:10px;line-height:1.6}
+.ladder-invite-form{padding-top:8px;border-top:1px solid #2b3a50}
+.ladder-invite-form input{min-width:0;border-radius:5px}
+.ladder-invite-form .challenge{border-radius:5px}
+.ladder-invites{border-radius:8px;background:linear-gradient(130deg,#182438,#101722)}
+.ladder-invite{margin:0;padding:11px 0}
+.ladder-message{border-radius:6px}
+.ladder-page>.section-intro:last-child{margin-top:18px;padding:15px 17px;border:1px solid #2d3b50;border-radius:7px;background:#101925;color:#a8b7cb}
+@media(max-width:760px){
+ .ladder-page{padding:36px 5% 48px}
+ .ladder-grid{grid-template-columns:1fr;gap:13px;margin-top:20px}
+ .ladder-card-active{padding:19px;gap:10px}
+ .ladder-card-active>b{font-size:34px}
+ .ladder-card-active>.ladder-number{font-size:26px}
+ .ladder-team-list{max-height:180px}
+}
