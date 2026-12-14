@@ -45,3 +45,20 @@
 
 /* Dedicated ladder directory and community rules */
 .ladder-page h2,.rules-page h2{font:900 clamp(38px,5vw,54px)/1 'Barlow Condensed';margin:8px 0 12px}.ladder-page h2 em,.rules-page h2 em{font-style:normal;color:var(--red)}.section-intro{color:#9eabbe;font-size:12px;line-height:1.7;margin:0 0 20px}.ladder-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}.ladder-card{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-height:160px;padding:17px;margin:0;background:linear-gradient(145deg,#172337,#101722);border:1px solid #35435a}.ladder-card .ladder-number{position:absolute;right:14px;top:12px;color:#64738a;font:800 22px 'Barlow Condensed'}.ladder-card small{font-size:8px;color:#9eacc0;letter-spacing:1px;font-weight:900}.ladder-card>b{font:900 28px 'Barlow Condensed';color:#fff}.ladder-card p{margin:0;color:#aab6c8;font-size:10px}.ladder-status{margin-top:auto;color:#ff8b97;font-size:8px;font-weight:900;letter-spacing:1.5px}.rules-list{border-top:1px solid #30394a}.rule-row{display:flex;align-items:flex-start;gap:18px;margin:0;padding:18px 10px;background:#111722;border-bottom:1px solid #30394a}.rule-row>b{font:900 25px 'Barlow Condensed';color:var(--red)}.rule-row h3{margin:0 0 7px;font:800 18px 'Barlow Condensed'}.rule-row p{margin:0;color:#aab6c8;font-size:11px;line-height:1.7}@media(max-width:720px){.ladder-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.ladder-card{min-height:145px;padding:12px}.ladder-card>b{font-size:24px}.rule-row{gap:12px;padding:15px 5px}}
+
+/* Interactive ladder registration and team controls */
+.ladder-card-active{align-items:stretch}
+.ladder-card-active .ladder-action{justify-content:center;width:100%;margin-top:4px}
+.ladder-team-name,.ladder-invite-form input{width:100%;min-width:0;background:#0c1420}
+.ladder-team-list{display:flex;flex-direction:column;gap:5px;max-height:120px;overflow:auto}
+.ladder-team-option{padding:8px 9px;text-align:left;background:#0c1420;border:1px solid #344158;color:#cbd5e4;font-size:10px}
+.ladder-team-option:hover{border-color:var(--blue)}
+.ladder-invite-form{display:flex;gap:6px;flex-wrap:wrap}
+.ladder-invite-form input{flex:1}
+.ladder-message{padding:11px 13px;margin:14px 0;background:#111d2d;border:1px solid #42536d;color:#e1eaf8;font-size:11px;line-height:1.5}
+.ladder-invites{margin:18px 0;padding:15px;background:#111722;border:1px solid #39465d}
+.ladder-invites h3{margin:0 0 10px;font:800 18px 'Barlow Condensed';letter-spacing:1px}
+.ladder-invite{display:flex;align-items:center;gap:9px;padding:9px 0;border-top:1px solid #30394a}
+.ladder-invite span{display:flex;flex:1;flex-direction:column;gap:4px}
+.ladder-invite small{font-size:8px;color:#96a4b8}
+@media(max-width:720px){.ladder-invite{flex-wrap:wrap}.ladder-invite span{flex-basis:100%}}
