@@ -155,3 +155,22 @@
 .ladder-create-panel{margin:18px 0 22px;padding:18px;border:1px solid #344b69;border-radius:8px;background:#0a1320}.ladder-create-panel h4{margin:0 0 6px;color:#f3f7ff}.ladder-create-panel p{margin:0 0 12px;color:#aabbd0;font-size:13px;line-height:1.5}.ladder-create-panel .ladder-team-name{margin-bottom:10px}.ladder-create-panel .ladder-action{width:100%;min-height:44px}
 
 .team-management-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 16px}.team-management-actions .danger{border-color:#a83245;color:#ff8b9a}.team-management-actions .danger:hover{background:#35131c}
+
+/* SwitchBattles2 premium ladder presentation */
+.ladder-standings{margin:18px 0 10px;overflow:hidden;border:1px solid #2c3d55;border-radius:12px;background:linear-gradient(160deg,#111d2c,#0a111b)}
+.ladder-standings-summary{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1px;background:#29394e;border-bottom:1px solid #29394e}
+.ladder-standings-summary>div{display:flex;flex-direction:column;gap:5px;padding:15px 17px;background:#111d2c}
+.ladder-standings-summary small{color:#8298b4;font-size:8px;font-weight:900;letter-spacing:1.3px}
+.ladder-standings-summary b{color:#f5f7fc;font:900 21px 'Barlow Condensed';text-transform:uppercase}
+.ladder-standings-headrow,.ladder-standing-card{display:grid;grid-template-columns:minmax(125px,1.7fr) .42fr .42fr .65fr minmax(100px,1.3fr);gap:10px;align-items:center}
+.ladder-standings-headrow{padding:11px 16px;background:#0c1521;color:#8296b0;font-size:8px;font-weight:900;letter-spacing:1.2px}
+.ladder-standing-card{margin:0;padding:14px 16px;border-top:1px solid #26364a;background:linear-gradient(90deg,#152236,#101a28);color:#e9eef7;text-align:center}
+.ladder-standing-card:nth-child(odd){background:linear-gradient(90deg,#19283d,#111b29)}
+.standing-team-identity{display:flex;align-items:center;gap:11px;min-width:0;text-align:left}
+.standing-rank{display:grid;place-items:center;min-width:32px;height:32px;border-radius:8px;background:#263750;color:#d7e6ff;font:900 14px 'Barlow Condensed'}
+.standing-team-identity>div{min-width:0}.standing-team-identity b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#fff;font-size:12px}.standing-team-identity small{display:block;margin-top:4px;color:#849ab7;font-size:7px;font-weight:900;letter-spacing:1px}
+.ladder-standing-card>strong{font:900 16px 'Barlow Condensed';font-variant-numeric:tabular-nums}.ladder-standing-card .standing-winrate{color:#6ee7b7}
+.standing-actions{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:5px}.standing-actions button{min-height:30px;padding:6px 8px;font-size:8px}
+.ladder-empty-state{display:flex;flex-direction:column;align-items:center;gap:8px;padding:36px 18px;text-align:center;color:#9db0c9}.ladder-empty-state svg{color:#e7b85d}.ladder-empty-state b{color:#fff;font:900 20px 'Barlow Condensed';text-transform:uppercase}.ladder-empty-state p{max-width:340px;margin:0;font-size:11px;line-height:1.6}
+.standing-player-tag{color:#91a6c1;font-size:8px;font-weight:900;letter-spacing:1px}
+@media(max-width:650px){.ladder-standings-summary{grid-template-columns:1fr 1fr}.ladder-standings-summary>div:first-child{grid-column:1/-1}.ladder-standings-headrow{display:none}.ladder-standing-card{grid-template-columns:minmax(0,1fr) repeat(3,35px);gap:7px;padding:12px 10px}.ladder-standing-card .standing-actions{grid-column:1/-1;justify-content:flex-start;padding-left:42px}.ladder-standing-card .standing-actions button{flex:1}.player-standing-card{grid-template-columns:minmax(0,1fr) repeat(3,35px)}}
