@@ -369,3 +369,15 @@
 .private-match-form button{display:flex;align-items:center;justify-content:center;gap:5px;min-height:44px;border-radius:11px}
 .private-chat-footnote{padding:0 14px 12px;text-align:center;font-size:9px;letter-spacing:.25px;color:#7089a1}
 @media(max-width:650px){.private-match-chat{min-height:430px}.private-match-head{padding:14px 12px}.private-chat-players{grid-template-columns:1fr}.private-chat-player{padding:9px}.private-chat-avatar{width:38px;height:38px;flex-basis:38px}.private-match-feed{height:250px;min-height:220px;padding:12px}.private-message{max-width:90%}}
+
+
+.private-match-report-tools{display:grid;gap:10px;padding:12px 14px;border-top:1px solid rgba(90,150,255,.18);background:rgba(8,16,31,.72)}
+.private-report-form,.private-result-review{display:grid;gap:10px;padding:14px;border:1px solid rgba(75,145,255,.28);border-radius:13px;background:rgba(16,29,52,.82)}
+.private-report-form>b,.private-result-review>b{font-size:12px;letter-spacing:.09em;color:#dceaff}
+.private-report-form label,.team-match-schedule label{display:grid;gap:6px;color:#aebed8;font-size:10px;font-weight:800;letter-spacing:.07em}
+.private-report-form input,.private-report-form select,.team-match-schedule input{width:100%;min-width:0;padding:11px 12px;border:1px solid rgba(120,160,220,.28);border-radius:9px;background:#0a1426;color:#f4f7ff;font:inherit}
+.private-report-form>div{display:flex;gap:8px;flex-wrap:wrap}
+.private-result-review small{color:#aebed8;line-height:1.5}
+.team-match-schedule{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:10px;margin-top:12px;padding-top:12px;border-top:1px solid rgba(120,160,220,.16)}
+.team-match-schedule input{font-size:12px}
+@media(max-width:560px){.team-match-schedule{grid-template-columns:1fr}.team-match-schedule button{width:100%}.private-report-form>div button{flex:1}}
