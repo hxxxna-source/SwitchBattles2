@@ -145,7 +145,11 @@ function App(){
   const teamKey=def.teamKey||def.key;
   const name=(teamNames[teamKey]||'').trim();
   if(name.length<2||name.length>32){setLadderMessage('Enter a team name with 2–32 characters.');return}
-  setLadderBusy(true);setLadderMessage('Checking team name…');
+  setLadderBusy(true);setLadderMessage('Checking your ladder eligibility…');
+  const {data:currentMembership,error:membershipError}=await supabase.from('ladder_team_members').select('team_id,ladder_teams!inner(name,ladder_key)').eq('user_id',user.id).eq('ladder_teams.ladder_key',teamKey).eq('ladder_teams.is_disbanded',false).limit(1).maybeSingle();
+  if(membershipError){setLadderMessage('Could not verify your current team: '+membershipError.message);setLadderBusy(false);return}
+  if(currentMembership){setLadderMessage('You already belong to '+currentMembership.ladder_teams.name+' in this ladder. One account can be on only one team per ladder.');setLadderBusy(false);return}
+  setLadderMessage('Checking team name…');
   const {data:existing,error:checkError}=await supabase.from('ladder_teams').select('id').eq('ladder_key',teamKey).ilike('name',name).eq('is_disbanded',false).limit(1);
   if(checkError){setLadderMessage('Could not verify that team name: '+checkError.message);setLadderBusy(false);return}
   if(existing?.length){setLadderMessage('That team name is already in use in this ladder. Choose another name.');setLadderBusy(false);return}
@@ -184,7 +188,11 @@ function App(){
  const inviteToTeam=async(team,invitee)=>{
   if(!invitee?.user_id){setLadderMessage('Choose a player from the search results first.');return}
   if(invitee.user_id===user.id){setLadderMessage('You cannot invite yourself.');return}
-  setLadderBusy(true);setLadderMessage('Sending team invitation…');
+  setLadderBusy(true);setLadderMessage('Checking player eligibility…');
+  const {data:ladderMembership,error:ladderMembershipError}=await supabase.from('ladder_team_members').select('team_id,ladder_teams!inner(name,ladder_key)').eq('user_id',invitee.user_id).eq('ladder_teams.ladder_key',team.ladder_key).eq('ladder_teams.is_disbanded',false).limit(1).maybeSingle();
+  if(ladderMembershipError){setLadderMessage('Could not check the player\'s ladder team: '+ladderMembershipError.message);setLadderBusy(false);return}
+  if(ladderMembership){setLadderMessage(invitee.username+' is already on '+ladderMembership.ladder_teams.name+' in this ladder. Each account can belong to only one team per ladder.');setLadderBusy(false);return}
+  setLadderMessage('Sending team invitation…');
   const {data:existingMember,error:memberCheckError}=await supabase.from('ladder_team_members').select('user_id').eq('team_id',team.id).eq('user_id',invitee.user_id).maybeSingle();
   if(memberCheckError){setLadderMessage('Could not check the team roster: '+memberCheckError.message);setLadderBusy(false);return}
   if(existingMember){setLadderMessage('That player is already on this team.');setLadderBusy(false);return}
@@ -198,6 +206,10 @@ function App(){
  };
  const acceptTeamInvite=async(invite)=>{
   setLadderBusy(true);setLadderMessage('');
+  const inviteLadderKey=invite.ladder_teams?.ladder_key;
+  const {data:currentMembership,error:membershipError}=await supabase.from('ladder_team_members').select('team_id,ladder_teams!inner(name,ladder_key)').eq('user_id',user.id).eq('ladder_teams.ladder_key',inviteLadderKey).eq('ladder_teams.is_disbanded',false).neq('team_id',invite.team_id).limit(1).maybeSingle();
+  if(membershipError){setLadderMessage('Could not verify your current ladder team: '+membershipError.message);setLadderBusy(false);return}
+  if(currentMembership){setLadderMessage('You are already on '+currentMembership.ladder_teams.name+' in this ladder. Leave that team before accepting another invitation.');setLadderBusy(false);return}
   const {error:updateError}=await supabase.from('ladder_team_invites').update({status:'accepted'}).eq('id',invite.id).eq('status','pending');
   if(updateError){setLadderMessage(updateError.message);setLadderBusy(false);return}
   const {error:memberError}=await supabase.from('ladder_team_members').insert({team_id:invite.team_id,user_id:user.id,role:'member'});
