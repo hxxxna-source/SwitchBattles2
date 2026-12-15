@@ -304,3 +304,5 @@
 .ladder-ign-edit-row input{flex:1;min-width:0}
 .ladder-ign-editor>small{display:block;margin-top:9px;opacity:.65;line-height:1.5}
 @media(max-width:600px){.ladder-ign-edit-row{flex-direction:column}.ladder-ign-edit-row button{width:100%}}
+
+.team-roster-names span{font-size:14px;font-weight:750;overflow-wrap:anywhere;color:#eaf5ff}
