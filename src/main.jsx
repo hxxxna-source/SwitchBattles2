@@ -10,7 +10,7 @@ function App(){
  const [finderLadderFilter,setFinderLadderFilter]=useState('All Ladders');
  const [postMatchOpen,setPostMatchOpen]=useState(false);
  const [postLadderKey,setPostLadderKey]=useState('nba2k27_1v1');
- const [postMode,setPostMode]=useState('REGs');
+ const [postMode,setPostMode]=useState('1v1 MyPLAYER');
  const [postingMatch,setPostingMatch]=useState(false);
  const [query,setQuery]=useState('');
  const [posts,setPosts]=useState([]);
@@ -71,7 +71,7 @@ function App(){
   {game:'NBA 2K27 MYTEAM',name:'2v2 TTP',detail:'Best of 3 · Teams',key:'nba2k27_myteam_2v2_ttp',type:'team',size:2,teamKey:'nba2k27_myteam_2v2_ttp'},
   {game:'MADDEN NFL 27',name:'1v1',detail:'Head-to-head ladder',key:'madden27_1v1',type:'team',size:1}
  ];
- const matchModes={nba2k27_1v1:['REGs','MyPLAYER'],nba2k27_2v2:['2v2 Stage'],nba2k27_3v3:['3v3 Stage'],nba2k27_5v5:['5v5 The Rec'],nba2k27_myteam_1v1_ttp:['1v1 TTP · Best of 3'],nba2k27_myteam_2v2_ttp:['2v2 TTP · Best of 3'],madden27_1v1:['REGs 1v1']};
+ const matchModes={nba2k27_1v1:['1v1 MyPLAYER','1v1 REGs'],nba2k27_2v2:['2v2 Stage'],nba2k27_3v3:['3v3 Stage'],nba2k27_5v5:['5v5 The Rec'],nba2k27_myteam_1v1_ttp:['1v1 TTP · Best of 3'],nba2k27_myteam_2v2_ttp:['2v2 TTP · Best of 3'],madden27_1v1:['REGs 1v1']};
  const ladderLabel=(key)=>{const item=ladderDefs.find(x=>x.key===key);return item?item.game+' · '+item.name:'Ladder not specified'};
  const loadLadderData=async()=>{
   if(!supabase){setLadderMessage('Database connection is not configured.');return}
