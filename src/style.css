@@ -381,3 +381,12 @@
 .team-match-schedule{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:10px;margin-top:12px;padding-top:12px;border-top:1px solid rgba(120,160,220,.16)}
 .team-match-schedule input{font-size:12px}
 @media(max-width:560px){.team-match-schedule{grid-template-columns:1fr}.team-match-schedule button{width:100%}.private-report-form>div button{flex:1}}
+
+
+/* Inline result reporting inside the team match center */
+.team-inline-report-form{margin:12px 0 4px;padding:14px;background:linear-gradient(145deg,rgba(21,42,68,.96),rgba(9,17,30,.98));border-color:rgba(67,174,255,.38)}
+.team-inline-report-form>div{display:flex;gap:8px;flex-wrap:wrap}
+.team-inline-report-form>div button{min-height:42px}
+.team-match-card{min-width:0;overflow-wrap:anywhere}
+.team-match-card-meta{display:flex;flex-wrap:wrap;gap:8px 18px}
+@media(max-width:560px){.team-inline-report-form>div button{flex:1}.team-match-card-meta{display:grid;gap:6px}}
