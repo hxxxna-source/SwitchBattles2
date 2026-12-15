@@ -289,3 +289,18 @@
 .inbox-invite{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:12px 0;padding:16px;border:1px solid rgba(255,255,255,.12);border-radius:14px}
 .inbox-invite-actions{display:flex;gap:8px;flex-wrap:wrap}
 @media(max-width:600px){.team-player-search-row,.selected-invite-player,.inbox-invite{flex-direction:column;align-items:stretch}.team-player-search-row button,.selected-invite-player button,.inbox-invite-actions button{width:100%}}
+
+/* Ladder-specific player identities */
+.team-roster-list{display:grid;gap:10px;margin:12px 0 18px}
+.team-roster-member{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid rgba(255,255,255,.1);border-radius:13px;background:rgba(255,255,255,.035)}
+.team-roster-avatar{width:38px;height:38px;display:grid;place-items:center;flex:0 0 38px;border-radius:50%;background:linear-gradient(135deg,rgba(255,55,82,.28),rgba(30,173,255,.25));font-weight:800}
+.team-roster-names{display:flex;flex:1;min-width:0;flex-direction:column;gap:3px}
+.team-roster-names b{font-size:15px;letter-spacing:.02em;overflow-wrap:anywhere}
+.team-roster-names small{font-size:11px;opacity:.65}
+.you-tag{font-size:10px;font-weight:800;letter-spacing:.12em;color:#57c8ff}
+.ladder-ign-editor{margin-top:18px;padding:16px;border:1px solid rgba(36,177,255,.28);border-radius:14px;background:rgba(36,177,255,.045)}
+.ladder-ign-editor>label{display:block;margin-bottom:9px;font-size:11px;font-weight:800;letter-spacing:.12em}
+.ladder-ign-edit-row{display:flex;gap:9px;align-items:stretch}
+.ladder-ign-edit-row input{flex:1;min-width:0}
+.ladder-ign-editor>small{display:block;margin-top:9px;opacity:.65;line-height:1.5}
+@media(max-width:600px){.ladder-ign-edit-row{flex-direction:column}.ladder-ign-edit-row button{width:100%}}
