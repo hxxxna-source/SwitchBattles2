@@ -393,7 +393,7 @@ function App(){
   </article>
  }):<div className='team-match-empty'><b>No matches yet</b><span>When this team accepts or posts a challenge, it will appear here.</span></div>}
  </section>
- {(isAdmin||isCreator)&&<section className='team-admin-report-center'><div className='team-match-section-heading'><div><span>ADMIN TOOLS</span><h4>REPORT REVIEW</h4><p>Review disputed results and record the correct winner.</p></div><b className='team-match-count'>{teamPageReports.length}</b></div>
+ {false&&(isAdmin||isCreator)&&<section className='team-admin-report-center'><div className='team-match-section-heading'><div><span>ADMIN TOOLS</span><h4>REPORT REVIEW</h4><p>Review disputed results and record the correct winner.</p></div><b className='team-match-count'>{teamPageReports.length}</b></div>
  {teamPageLoading?<div className='team-match-empty'>Loading reports…</div>:teamPageReports.length?teamPageReports.map(report=>{
   const match=teamPageMatches.find(m=>m.id===report.match_id);
   return <article className='team-admin-report-v2' key={report.id}>
