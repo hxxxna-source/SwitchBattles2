@@ -306,3 +306,28 @@
 @media(max-width:600px){.ladder-ign-edit-row{flex-direction:column}.ladder-ign-edit-row button{width:100%}}
 
 .team-roster-names span{font-size:14px;font-weight:750;overflow-wrap:anywhere;color:#eaf5ff}
+
+
+/* Private chat is created automatically for accepted matches */
+.active-match-center{margin:28px 0;padding:clamp(16px,3vw,24px);border:1px solid rgba(54,167,255,.3);border-radius:16px;background:linear-gradient(145deg,rgba(15,32,52,.96),rgba(7,13,23,.98))}
+.active-match-center h2{margin:5px 0;font-size:clamp(22px,4vw,32px)}
+.active-match-center h2 em{color:#4cb8ff;font-style:normal}
+.active-match-grid{display:grid;grid-template-columns:minmax(190px,.72fr) minmax(0,1.6fr);gap:14px;margin-top:16px}
+.active-match-list{display:grid;align-content:start;gap:8px}
+.active-match-item{display:grid;gap:6px;width:100%;padding:13px;border:1px solid rgba(255,255,255,.12);border-radius:10px;background:#0a1421;color:#fff;text-align:left;cursor:pointer}
+.active-match-item.selected{border-color:#39adff;background:#102944}
+.active-match-item b{font-size:12px}
+.active-match-item small,.private-match-head small{font-size:10px;color:#9eb2c9;overflow-wrap:anywhere}
+.private-match-chat{min-width:0;border:1px solid rgba(255,255,255,.12);border-radius:12px;background:#080f19;overflow:hidden}
+.private-match-head{display:grid;gap:5px;padding:14px;border-bottom:1px solid rgba(255,255,255,.1);background:rgba(39,139,220,.08)}
+.private-match-head b{font-size:12px;letter-spacing:1px;color:#65c4ff}
+.private-match-feed{height:260px;overflow:auto;display:flex;flex-direction:column;gap:10px;padding:13px}
+.private-message{max-width:88%;padding:9px 11px;border-radius:10px;background:#14263a;overflow-wrap:anywhere}
+.private-message.mine{align-self:flex-end;background:#123d5d}
+.private-message.theirs{align-self:flex-start}
+.private-message span,.private-message small{font-size:9px;color:#9bb5cf}
+.private-message p{margin:4px 0;color:#f4f8ff;font-size:13px;line-height:1.45}
+.private-match-form{display:flex;gap:8px;padding:10px;border-top:1px solid rgba(255,255,255,.1)}
+.private-match-form input{min-width:0;flex:1}
+.private-match-form button{flex:0 0 auto}
+@media(max-width:650px){.active-match-grid{grid-template-columns:1fr}.active-match-list{grid-template-columns:1fr 1fr}.active-match-item{min-width:0;padding:10px}.private-match-feed{height:220px}.private-match-form{flex-direction:column}.private-match-form button{width:100%}}
