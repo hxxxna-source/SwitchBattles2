@@ -388,7 +388,7 @@ function App(){
    {m.status==='reported'&&!canVerify&&<div className='team-match-awaiting'>RESULT SUBMITTED · AWAITING OPPONENT VERIFICATION</div>}
    {reportFormMatchId===m.id&&m.status==='accepted'&&<form className='team-match-report-form' onSubmit={e=>{e.preventDefault();submitPrivateMatchReport()}}>
     <div className='team-match-form-heading'><b>SUBMIT MATCH RESULT</b><small>Enter the final score and select the winner.</small></div>
-    <label>WINNING TEAM<select value={reportWinnerChoice} onChange={e=>setReportWinnerChoice(e.target.value)} required><option value=''>Choose winner</option><option value='you'>{selectedTeamPage.name{'}'} won</option><option value='opponent'>Opponent won</option></select></label>
+    <label>WINNING TEAM<select value={reportWinnerChoice} onChange={e=>setReportWinnerChoice(e.target.value)} required><option value=''>Choose winner</option><option value='you'>{selectedTeamPage.name} won</option><option value='opponent'>Opponent won</option></select></label>
     <label>FINAL SCORE<input value={reportScore} onChange={e=>setReportScore(e.target.value)} placeholder='Example: 21–17 or 2–1' maxLength={40} required/></label>
     <label>PROOF LINK <small>Optional</small><input type='url' value={reportEvidence} onChange={e=>setReportEvidence(e.target.value)} placeholder='Paste screenshot or video URL'/></label>
     <div className='team-match-form-actions'><button type='submit' className='primary' disabled={reportSubmitting}>{reportSubmitting?'SUBMITTING…':'SUBMIT RESULT'}</button><button type='button' className='challenge' onClick={()=>setReportFormMatchId('')}>CANCEL</button></div>
