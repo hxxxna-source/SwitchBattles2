@@ -111,8 +111,13 @@ function App(){
   setSelectedLadderKey(teamKey);setSelectedTeamPage(team);setTeamEditName(team.name);setTeamEditorOpen(false);
   setTeamNames(v=>({...v,[teamKey]:''}));
   const {error:memberError}=await supabase.from('ladder_team_members').insert({team_id:team.id,user_id:user.id,role:'captain'});
+  let registrationError=null;
+  if(!memberError){
+   const registration=await supabase.from('ladder_registrations').insert({ladder_key:teamKey,user_id:user.id,team_id:team.id});
+   registrationError=registration.error;
+  }
   await loadLadderData();
-  setLadderMessage(memberError?'Team created and listed, but captain roster setup failed: '+memberError.message:'Team created successfully. Invite teammates to fill your '+def.size+'-player roster.');
+  setLadderMessage(memberError?'Team created, but captain roster setup failed: '+memberError.message:registrationError?'Team created, but ladder registration failed: '+registrationError.message:'Team created and registered successfully. Invite teammates to fill your '+def.size+'-player roster.');
   setLadderBusy(false);
  };
  const inviteToTeam=async(team)=>{
@@ -125,7 +130,10 @@ function App(){
   const {error:updateError}=await supabase.from('ladder_team_invites').update({status:'accepted'}).eq('id',invite.id).eq('status','pending');
   if(updateError){setLadderMessage(updateError.message);setLadderBusy(false);return}
   const {error:memberError}=await supabase.from('ladder_team_members').insert({team_id:invite.team_id,user_id:user.id,role:'member'});
-  setLadderMessage(memberError?memberError.message:'Invitation accepted. You joined the team.');
+  if(memberError){setLadderMessage('Invitation accepted, but roster join failed: '+memberError.message);await loadLadderData();setLadderBusy(false);return}
+  const ladderKey=invite.ladder_teams?.ladder_key;
+  const registration=ladderKey?await supabase.from('ladder_registrations').insert({ladder_key:ladderKey,user_id:user.id,team_id:invite.team_id}):{error:new Error('Team ladder could not be identified.')};
+  setLadderMessage(registration.error?'You joined the roster, but ladder registration failed: '+registration.error.message:'Invitation accepted. You joined the team ladder.');
   await loadLadderData();setLadderBusy(false);
  };
  const declineTeamInvite=async(invite)=>{
