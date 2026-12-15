@@ -390,3 +390,13 @@
 .team-match-card{min-width:0;overflow-wrap:anywhere}
 .team-match-card-meta{display:flex;flex-wrap:wrap;gap:8px 18px}
 @media(max-width:560px){.team-inline-report-form>div button{flex:1}.team-match-card-meta{display:grid;gap:6px}}
+
+
+/* Clean team match history */
+.team-match-card-clean{gap:10px;padding:14px 15px}
+.team-match-card-clean .team-match-card-meta{display:flex;flex-wrap:wrap;gap:6px;color:var(--muted,#9aa3b2);font-size:.76rem}
+.team-match-teams{display:flex;align-items:center;flex-wrap:wrap;gap:9px;padding:9px 0}
+.team-match-teams>span:first-of-type{font-size:.7rem;font-weight:900;letter-spacing:.12em;color:var(--muted,#9aa3b2)}
+.team-profile-link{border:1px solid rgba(255,255,255,.12);border-radius:9px;background:rgba(255,255,255,.045);color:inherit;padding:8px 11px;font:inherit;font-weight:800;text-align:left;cursor:pointer;transition:border-color .18s,background .18s}
+button.team-profile-link:hover{border-color:var(--accent,#e52b4b);background:rgba(229,43,75,.1)}
+.team-profile-link.missing-team-name{opacity:.6;cursor:default}
