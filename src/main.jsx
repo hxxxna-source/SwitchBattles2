@@ -326,7 +326,7 @@ function App(){
   const now=new Date().toISOString();
   const {data,error}=await supabase.from('matches').update({status:'completed',result_confirmed_at:now,updated_at:now}).eq('id',match.id).eq('status','reported').neq('reported_by',user.id).select('id').maybeSingle();
   if(error||!data){setPrivateChatError(error?.message||'The result could not be verified. Refresh and try again.');return}
-  setPrivateChatError('');await loadActiveMatches();await loadPrivateChat(match.id);
+  setPrivateChatError('');await loadActiveMatches();if(tab==='Ladders'&&selectedTeamPage)await openTeamPage(selectedTeamPage);else await loadPrivateChat(match.id);
  };
  const scheduleTeamMatch=async(match)=>{
   const value=teamScheduleDrafts[match.id];
