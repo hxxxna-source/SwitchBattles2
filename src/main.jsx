@@ -306,7 +306,7 @@ function App(){
   if(!match||!user||![match.created_by,match.accepted_by].includes(user.id)){setPrivateChatError('Only the two players in this match can submit its result.');return}
   if(match.status!=='accepted'){setPrivateChatError('This match is no longer awaiting a result report.');return}
   if(!reportWinnerChoice||!reportScore.trim()){setPrivateChatError('Choose the winner and enter the final score.');return}
-  if(reportEvidence.trim()&&!/^https?:\\/\\//i.test(reportEvidence.trim())){setPrivateChatError('Proof link must start with http:// or https://');return}
+  if(reportEvidence.trim()&&!/^https?:\/\//i.test(reportEvidence.trim())){setPrivateChatError('Proof link must start with http:// or https://');return}
   const winnerId=reportWinnerChoice==='you'?user.id:(match.created_by===user.id?match.accepted_by:match.created_by);
   const reason='Reported winner: '+(reportWinnerChoice==='you'?'YOU':'OPPONENT')+'. Result: '+reportScore.trim();
   setReportSubmitting(true);setPrivateChatError('');
