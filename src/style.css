@@ -462,3 +462,29 @@ button.team-profile-link:hover{border-color:var(--accent,#e52b4b);background:rgb
  .team-match-form-actions{grid-template-columns:1fr 1fr}
  .team-match-form-actions button{min-width:0;padding-inline:8px;font-size:10px}
 }
+
+/* GameBattles / UMG-style ladder standings overview */
+.ladder-overview-sections{display:grid;gap:20px;margin:22px 0}
+.ladder-overview-section{min-width:0;overflow:hidden;border:1px solid rgba(91,157,218,.22);border-radius:14px;background:linear-gradient(145deg,rgba(13,27,44,.98),rgba(6,13,23,.98));box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.ladder-overview-heading{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:17px 18px;border-bottom:1px solid rgba(255,255,255,.09);background:linear-gradient(100deg,rgba(35,112,174,.13),rgba(220,42,69,.07))}
+.ladder-overview-heading>div{display:flex;align-items:center;gap:13px;min-width:0}
+.ladder-overview-heading .ladder-number{display:grid;place-items:center;flex:0 0 39px;width:39px;height:39px;border:1px solid rgba(72,178,255,.35);border-radius:9px;color:#75caff;font-weight:950}
+.ladder-overview-heading small{color:#67bdff;font-size:9px;font-weight:900;letter-spacing:1.4px}
+.ladder-overview-heading h3{margin:3px 0;font-size:clamp(15px,2.4vw,20px);color:#f4f8ff;letter-spacing:.5px}
+.ladder-overview-heading p{margin:0;color:#91a6bc;font-size:10px}
+.ladder-overview-heading>button{display:flex;align-items:center;gap:5px;min-height:39px;white-space:nowrap;font-size:9px}
+.ladder-table-wrap{width:100%;overflow-x:auto}
+.ladder-table{display:grid;grid-template-columns:54px minmax(140px,1fr) 54px 54px 78px 80px;align-items:center;gap:8px;min-width:480px;padding:11px 16px;text-align:left}
+.ladder-table-head{background:rgba(1,8,16,.42);color:#829ab2;font-size:8px;font-weight:950;letter-spacing:1.1px}
+.ladder-table-row{width:100%;border:0;border-top:1px solid rgba(255,255,255,.055);background:transparent;color:#dce9f7;font:inherit;cursor:pointer;transition:background .15s}
+.ladder-table-row:hover{background:rgba(50,151,225,.1)}
+.ladder-table-row>strong{font-size:13px;font-variant-numeric:tabular-nums;text-align:center}
+.ladder-table-rank{color:#8ca5bd;font-size:13px;font-weight:950;text-align:center}
+.ladder-table-first .ladder-table-rank{color:#ffd477}
+.ladder-table-team{display:grid;gap:3px;min-width:0}
+.ladder-table-team b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#f2f7ff;font-size:12px}
+.ladder-table-team small{color:#6e9cbe;font-size:8px;font-weight:850;letter-spacing:.8px}
+.ladder-table-record{color:#a9bdd0;font-size:11px;font-weight:800;text-align:center;font-variant-numeric:tabular-nums}
+.ladder-overview-empty{padding:22px 16px;color:#8fa5bc;font-size:11px;text-align:center}
+.ladder-see-all{display:block;width:100%;border:0;border-top:1px solid rgba(255,255,255,.07);border-radius:0;padding:12px;color:#70c6ff;font-size:9px;font-weight:900;letter-spacing:1px}
+@media(max-width:560px){.ladder-overview-sections{gap:14px;margin:16px 0}.ladder-overview-heading{align-items:flex-start;padding:13px 12px}.ladder-overview-heading>button{min-height:35px;padding:8px;font-size:8px}.ladder-overview-heading .ladder-number{width:32px;height:32px;flex-basis:32px}.ladder-table{padding:10px 11px;grid-template-columns:40px minmax(120px,1fr) 40px 40px 62px 58px;gap:5px}.ladder-table-head{font-size:7px}.ladder-table-row>strong{font-size:11px}.ladder-table-team b{font-size:11px}}
