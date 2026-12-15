@@ -400,3 +400,65 @@
 .team-profile-link{border:1px solid rgba(255,255,255,.12);border-radius:9px;background:rgba(255,255,255,.045);color:inherit;padding:8px 11px;font:inherit;font-weight:800;text-align:left;cursor:pointer;transition:border-color .18s,background .18s}
 button.team-profile-link:hover{border-color:var(--accent,#e52b4b);background:rgba(229,43,75,.1)}
 .team-profile-link.missing-team-name{opacity:.6;cursor:default}
+
+
+/* Team match history and reporting: clean responsive redesign */
+.team-match-center,.team-admin-report-center{display:grid;gap:13px;margin:22px 0;padding:clamp(14px,2.5vw,21px);border:1px solid rgba(84,164,255,.18);border-radius:16px;background:linear-gradient(155deg,rgba(13,26,43,.96),rgba(6,12,21,.98));}
+.team-admin-report-center{border-color:rgba(255,76,96,.2);background:linear-gradient(155deg,rgba(39,20,29,.7),rgba(9,13,22,.98));}
+.team-match-section-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:13px;border-bottom:1px solid rgba(255,255,255,.09);}
+.team-match-section-heading>div{min-width:0}.team-match-section-heading span{font-size:9px;font-weight:900;letter-spacing:1.8px;color:#56baff}
+.team-admin-report-center .team-match-section-heading span{color:#ff7182}
+.team-match-section-heading h4{margin:4px 0;font-size:clamp(19px,3vw,25px);letter-spacing:.3px;color:#f4f8ff}
+.team-match-section-heading p{margin:0;color:#8fa5bd;font-size:11px;line-height:1.5}
+.team-match-count{display:grid;place-items:center;flex:0 0 38px;width:38px;height:38px;border:1px solid rgba(83,177,255,.3);border-radius:12px;background:rgba(49,145,220,.12);color:#dff2ff;font-size:16px}
+.team-match-card-v2,.team-admin-report-v2{display:grid;gap:12px;min-width:0;padding:15px;border:1px solid rgba(255,255,255,.1);border-radius:13px;background:linear-gradient(135deg,rgba(22,39,59,.88),rgba(10,18,30,.96));box-shadow:0 8px 22px rgba(0,0,0,.13)}
+.team-admin-report-v2{border-color:rgba(255,92,110,.2)}
+.team-match-v2-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.team-match-game{font-size:12px;font-weight:900;color:#f3f8ff;letter-spacing:.2px}
+.team-match-game i{color:#5dbdff;font-style:normal}
+.team-match-pill{padding:6px 9px;border:1px solid rgba(255,255,255,.13);border-radius:20px;background:rgba(255,255,255,.05);font-size:8px;font-weight:950;letter-spacing:.8px;text-transform:uppercase;color:#dbe8f7}
+.team-match-pill.pill-accepted{border-color:rgba(69,174,255,.35);background:rgba(43,137,208,.12);color:#8bd0ff}
+.team-match-pill.pill-reported{border-color:rgba(255,185,84,.35);background:rgba(255,185,84,.1);color:#ffd28a}
+.team-match-pill.pill-completed{border-color:rgba(60,213,151,.3);background:rgba(60,213,151,.1);color:#7ce7b7}
+.team-match-pill.pill-cancelled{color:#ff9aa7;border-color:rgba(255,90,110,.3)}
+.team-match-v2-meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;color:#8298b1;font-size:9px;letter-spacing:.8px}
+.team-match-v2-meta b{color:#d1deed;font-size:10px;letter-spacing:0;font-weight:700}
+.team-match-v2-versus{display:grid;grid-template-columns:minmax(0,1fr) 32px minmax(0,1fr);align-items:center;gap:8px;padding:12px;border:1px solid rgba(255,255,255,.07);border-radius:11px;background:rgba(2,8,15,.32)}
+.team-match-team-link{min-width:0;min-height:42px;padding:9px 10px;border:1px solid rgba(67,167,255,.24);border-radius:9px;background:rgba(42,126,188,.1);color:#eaf6ff;font:inherit;font-size:12px;font-weight:850;overflow-wrap:anywhere;cursor:pointer}
+.team-match-team-link:hover{border-color:#56baff;background:rgba(42,126,188,.2)}
+.team-match-v2-versus>span:nth-child(2){text-align:center;color:#71869e;font-size:9px;font-weight:950;letter-spacing:1px}
+.team-match-pending{grid-column:3;color:#8298b1;font-size:10px;text-align:center}
+.team-match-result-box{padding:10px 12px;border-left:3px solid #52b8ff;border-radius:7px;background:rgba(49,142,211,.09);color:#e4f2ff;font-size:12px;overflow-wrap:anywhere}
+.team-match-result-box p{margin:5px 0 0;color:#a8bdd2;font-size:11px;line-height:1.5}
+.team-match-proof-link{width:max-content;max-width:100%;color:#69c5ff;font-size:10px;font-weight:900;letter-spacing:.6px;text-decoration:none;overflow-wrap:anywhere}
+.team-match-proof-link:hover{text-decoration:underline}
+.team-match-action{width:100%;min-height:44px!important;margin-top:2px}
+.team-match-awaiting{padding:10px;border:1px solid rgba(255,185,84,.22);border-radius:8px;background:rgba(255,185,84,.07);color:#ffd28a;font-size:9px;font-weight:900;letter-spacing:.8px;text-align:center}
+.team-match-report-form{display:grid;gap:11px;padding:14px;border:1px solid rgba(77,177,255,.3);border-radius:12px;background:rgba(5,14,25,.75)}
+.team-match-form-heading{display:grid;gap:4px}.team-match-form-heading b{color:#eff8ff;font-size:12px;letter-spacing:.8px}.team-match-form-heading small{color:#8fa7bf;font-size:10px}
+.team-match-report-form label,.team-match-schedule-v2 label{display:grid;gap:6px;color:#a9bdd2;font-size:9px;font-weight:900;letter-spacing:.8px}
+.team-match-report-form label small{display:inline;color:#7890a9;font-weight:500;letter-spacing:0}
+.team-match-report-form input,.team-match-report-form select,.team-match-schedule-v2 input,.team-report-actions-v2 select{box-sizing:border-box;width:100%;min-width:0;min-height:43px;padding:10px 12px;border:1px solid rgba(132,171,208,.23);border-radius:8px;background:#091625;color:#f3f8ff;font:inherit;font-size:12px}
+.team-match-form-actions{display:grid;grid-template-columns:1fr auto;gap:8px}.team-match-form-actions button{min-height:42px}
+.team-match-schedule-v2{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:9px;padding-top:11px;border-top:1px solid rgba(255,255,255,.08)}
+.team-match-schedule-v2 button{min-height:43px}
+.team-match-empty{display:grid;gap:5px;place-items:center;min-height:100px;padding:18px;border:1px dashed rgba(132,167,201,.2);border-radius:11px;color:#dce8f5;text-align:center;font-size:12px}
+.team-match-empty span{color:#8298b1;font-size:10px}
+.team-admin-report-v2>p{margin:0;color:#d8e4f1;font-size:12px;line-height:1.55;overflow-wrap:anywhere}
+.team-admin-report-v2 .team-match-v2-top small{color:#8fa5bd;font-size:9px}
+.team-admin-report-meta{color:#90a5bb;font-size:10px}
+.team-admin-report-meta b{color:#e8f2ff}
+.team-report-actions-v2{display:grid;gap:9px;padding-top:10px;border-top:1px solid rgba(255,255,255,.08)}
+.team-report-actions-v2 label{display:grid;gap:6px;color:#a9bdd2;font-size:9px;font-weight:900;letter-spacing:.8px}
+.team-report-actions-v2 button{min-height:42px}
+@media(max-width:560px){
+ .team-match-center,.team-admin-report-center{margin:16px 0;padding:12px;border-radius:13px}
+ .team-match-card-v2,.team-admin-report-v2{padding:12px;gap:10px}
+ .team-match-v2-versus{grid-template-columns:minmax(0,1fr) 24px minmax(0,1fr);gap:5px;padding:8px}
+ .team-match-team-link{padding:8px 5px;font-size:10px;min-height:48px}
+ .team-match-pending{font-size:9px}
+ .team-match-schedule-v2{grid-template-columns:1fr}
+ .team-match-schedule-v2 button{width:100%}
+ .team-match-form-actions{grid-template-columns:1fr 1fr}
+ .team-match-form-actions button{min-width:0;padding-inline:8px;font-size:10px}
+}
